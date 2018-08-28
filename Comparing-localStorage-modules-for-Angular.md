@@ -23,7 +23,8 @@ Watches changes for you, let's you be lazy.
 
 ### CONS
 
-Does not provide any fallback if localStorage is not supported.
+Does not provide any fallback if localStorage is not supported. 
+localStorage is limited to max 5MB on most mobile devices and can be deleted when the OS decides so on iOS.
 
 ## angular-storage
 
